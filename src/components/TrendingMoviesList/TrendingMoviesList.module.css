@@ -1,0 +1,19 @@
+.moviesList {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style-type: none;
+}
+
+.moviesListItem {
+  width: calc((100% - 40px) / 5);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0px 1px 5px -1px #7fd1b2;
+}
+
+.detailsLink {
+  color: #7fd1b2;
+  text-decoration: none;
+}

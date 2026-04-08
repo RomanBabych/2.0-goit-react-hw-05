@@ -1,0 +1,137 @@
+.container {
+  min-height: 100vh;
+  padding: 85px 10px 10px 10px;
+  background-color: #071821;
+}
+
+.topRatedTitle {
+  color: #7fd1b2;
+}
+
+.trendingTitle {
+  margin: 10px 0 0 10px;
+  color: #7fd1b2;
+}
+
+.sliderWrapper {
+  position: relative;
+}
+
+.topMovieWrapper {
+  padding: 5px;
+}
+
+.detailsLink {
+  text-decoration: none;
+}
+
+:global(.slick-slider) {
+  width: 100%;
+  margin: 0 auto;
+}
+
+:global(.slick-prev) {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:global(.slick-next) {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:global(.slick-prev) {
+  left: -3px;
+}
+
+:global(.slick-next) {
+  right: -3px;
+}
+
+:global(.slick-prev),
+:global(.slick-next) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  background-color: #7fd1b2;
+  border-radius: 50%;
+  padding: 0;
+  opacity: 0.7;
+  z-index: 10;
+}
+
+:global(.slick-prev::before),
+:global(.slick-next::before) {
+  display: inline-block;
+  line-height: 1;
+  font-size: 12px;
+  width: 12px;
+  height: 12px;
+  color: #fff;
+  transform: translateY(1px);
+}
+
+:global(.slick-prev.slick-disabled),
+:global(.slick-next.slick-disabled) {
+  opacity: 0.7;
+  background-color: #7fd1b2;
+}
+
+:global(.slick-prev.slick-disabled::before),
+:global(.slick-next.slick-disabled::before) {
+  opacity: 1;
+}
+
+:global(.slick-prev),
+:global(.slick-next),
+:global(.slick-prev:focus),
+:global(.slick-next:focus),
+:global(.slick-prev:active),
+:global(.slick-next:active),
+:global(.slick-prev.slick-disabled),
+:global(.slick-next.slick-disabled) {
+  opacity: 0.7;
+  background-color: #7fd1b2;
+}
+
+:global(.slick-dots) {
+  bottom: -16px;
+}
+
+:global(.slick-dots li.slick-active button:before) {
+  color: orangered;
+  opacity: 1;
+  padding: 0;
+}
+
+:global(.slick-dots li button:before) {
+  color: #7fd1b2;
+  opacity: 1;
+  padding: 0;
+}
+
+:global(.slick-prev:hover),
+:global(.slick-next:hover) {
+  background: #7fd1b2;
+  opacity: 1;
+}

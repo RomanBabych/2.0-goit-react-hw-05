@@ -1,0 +1,32 @@
+.container {
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 77px 10px 30px;
+  background-color: #071821;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.notificationWrapper {
+  color: #7fd1b2;
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.homeLink {
+  display: inline-block;
+  color: orangered;
+  transition: transform 0.3s ease-in-out;
+  text-decoration: none;
+}
+
+.homeLink:hover {
+  transform: scale(1.1);
+  text-decoration: underline;
+}

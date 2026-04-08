@@ -1,0 +1,36 @@
+.castWrapper {
+  padding: 20px 0;
+  scroll-margin-top: 77px;
+}
+
+.castList {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.castList li {
+  width: calc((100% - 60px) / 7);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0px 0px 2px 1px #7fd1b2;
+}
+
+.cardContentWrapper {
+  width: 100%;
+  padding: 8px;
+  background-color: #052c44;
+}
+
+.cardContentWrapper p {
+  text-align: center;
+  color: #7fd1b2;
+}
+
+.cardContentWrapper img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+}

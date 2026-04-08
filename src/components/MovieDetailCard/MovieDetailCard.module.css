@@ -1,0 +1,61 @@
+.detailsCard {
+  padding: 30px;
+  background-color: #052c44;
+  border: 1px solid black;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0px 0px 7px 1px #7fd1b2;
+}
+
+.contentWrapper {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+
+.posterWrapper {
+  width: 400px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0px 0px 18px 4px #7fd1b2;
+}
+
+.posterWrapper img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.description p {
+  color: #7fd1b2;
+}
+
+.additionalList {
+  list-style-type: none;
+}
+
+.link {
+  display: inline-block;
+  color: #7fd1b2;
+  transition: transform 0.3s ease-in-out;
+}
+
+.link:hover {
+  transform: scale(1.1);
+}
+
+.active {
+  color: orangered;
+}
+
+hr {
+  border-color: #7fd1b2;
+}

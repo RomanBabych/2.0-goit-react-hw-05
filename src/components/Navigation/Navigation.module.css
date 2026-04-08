@@ -1,0 +1,37 @@
+.header {
+  position: fixed;
+  width: 100%;
+  padding: 20px 20px;
+  background-color: #052c44;
+  box-shadow: 0px 0px 5px 1px #7fd1b2;
+  z-index: 9999;
+}
+.contentWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h1 {
+  color: #7fd1b2;
+}
+
+.nav {
+  display: flex;
+  gap: 10px;
+}
+
+.link {
+  text-decoration: none;
+  color: #7fd1b2;
+  transition: transform 0.3s ease-in-out;
+}
+
+.link:hover {
+  transform: scale(1.1);
+}
+
+.active {
+  color: orangered;
+  transform: scale(1.1);
+}

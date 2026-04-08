@@ -1,0 +1,17 @@
+.container {
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+.fallBack {
+  width: 100vw;
+  min-height: 100vh;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #071821;
+}

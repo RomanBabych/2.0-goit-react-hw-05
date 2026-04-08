@@ -1,0 +1,32 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 85px 50px 0 50px;
+  background-color: #071821;
+  position: relative;
+}
+
+.movieTitle {
+  margin-bottom: 10px;
+  align-self: center;
+  color: #7fd1b2;
+}
+
+.backLink {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+  color: #7fd1b2;
+  position: absolute;
+  top: 90px;
+  left: 20px;
+  text-decoration: none;
+  transition: transform 0.3s ease-in-out;
+}
+
+.backLink:hover {
+  transform: scale(1.1);
+}

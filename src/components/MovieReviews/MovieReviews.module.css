@@ -1,0 +1,37 @@
+.reviewsWrapper {
+  padding: 15px 0;
+  color: #7fd1b2;
+}
+
+.reviewsList {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  scroll-margin-top: 90px;
+}
+
+.reviewsList li {
+  display: flex;
+  gap: 30px;
+  border-radius: 6px;
+  padding: 10px;
+  background-color: #052c44;
+  box-shadow: 0px 0px 7px 1px #7fd1b2;
+}
+
+.authorContent img {
+  width: 150px;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+}
+
+.cursive {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.noReviews {
+  text-align: center;
+}
